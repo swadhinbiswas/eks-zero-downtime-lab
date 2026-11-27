@@ -1,0 +1,40 @@
+digraph eks_lab {
+  graph [rankdir=LR, bgcolor="white", fontname="Helvetica", fontsize=11, pad=0.25, nodesep=0.35, ranksep=0.55];
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=10, color="#cfd8dc", penwidth=1.2, margin="0.18,0.10"];
+  edge [fontname="Helvetica", fontsize=9, color="#607d8b", arrowsize=0.7];
+
+  subgraph cluster_vpc {
+    label=<<B>VPC 10.42.0.0/16</B><BR/><FONT POINT-SIZE="9">two public subnets, no NAT gateway, no load balancer</FONT>>;
+    fontname="Helvetica";
+    color="#b0bec5";
+    style="rounded,dashed";
+    margin=18;
+
+    cp [label=<<B>EKS control plane</B><BR/>Kubernetes 1.36<BR/><FONT POINT-SIZE="9">public endpoint</FONT>>, fillcolor="#e3f2fd"];
+
+    subgraph cluster_nodes {
+      label=<<B>Managed node groups</B>>;
+      fontname="Helvetica";
+      color="#cfd8dc";
+      style="rounded";
+      margin=12;
+
+      blue [label=<<B>Blue</B><BR/>2 x t3.small<BR/>Kubernetes 1.35<BR/><FONT POINT-SIZE="9">old capacity</FONT>>, fillcolor="#ffebee"];
+      green [label=<<B>Green</B><BR/>2 x t3.small<BR/>Kubernetes 1.36<BR/><FONT POINT-SIZE="9">new capacity</FONT>>, fillcolor="#e8f5e9"];
+      tools [label=<<B>Tools</B><BR/>1 x t3.micro<BR/>Kubernetes 1.35<BR/><FONT POINT-SIZE="9">load generator</FONT>>, fillcolor="#fff8e1"];
+    }
+
+    svc [label=<<B>Service web</B><BR/>6 x nginx replicas<BR/>PDB minAvailable 4<BR/><FONT POINT-SIZE="9">preStop 5s, grace 30s</FONT>>, fillcolor="#f3e5f5"];
+  }
+
+  cp -> blue [label="manages"];
+  cp -> green [label="manages"];
+  cp -> tools [label="manages"];
+
+  blue -> svc [style=dashed, label="before"];
+  green -> svc [style=bold, label="after"];
+  tools -> svc [label="HTTP 1/s", style=bold, color="#ef6c00", fontcolor="#ef6c00"];
+
+  note [shape=note, fillcolor="#fafafa", color="#bdbdbd", label=<<B>Zero-downtime drain</B><BR/><FONT POINT-SIZE="9">drain blue nodes one at a time<BR/>PDB keeps 4 replicas available<BR/>preStop lets endpoints update<BR/>79/79 requests returned 200</FONT>>];
+  svc -> note [style=invis];
+}

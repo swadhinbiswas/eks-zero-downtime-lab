@@ -1,0 +1,32 @@
+namespace/zero-downtime created
+service/web created
+deployment.apps/web created
+poddisruptionbudget.policy/web created
+Waiting for deployment "web" rollout to finish: 0 of 6 updated replicas are available...
+Waiting for deployment "web" rollout to finish: 1 of 6 updated replicas are available...
+Waiting for deployment "web" rollout to finish: 2 of 6 updated replicas are available...
+Waiting for deployment "web" rollout to finish: 3 of 6 updated replicas are available...
+Waiting for deployment "web" rollout to finish: 4 of 6 updated replicas are available...
+Waiting for deployment "web" rollout to finish: 5 of 6 updated replicas are available...
+deployment "web" successfully rolled out
+NAME                   READY   STATUS    RESTARTS   AGE   IP            NODE                                             NOMINATED NODE   READINESS GATES
+web-58f7958897-95qmq   1/1     Running   0          10s   10.42.2.221   ip-10-42-2-26.ap-southeast-1.compute.internal    <none>           <none>
+web-58f7958897-n5nmq   1/1     Running   0          10s   10.42.1.31    ip-10-42-1-104.ap-southeast-1.compute.internal   <none>           <none>
+web-58f7958897-sl28v   1/1     Running   0          10s   10.42.1.230   ip-10-42-1-104.ap-southeast-1.compute.internal   <none>           <none>
+web-58f7958897-sv54v   1/1     Running   0          10s   10.42.2.36    ip-10-42-2-26.ap-southeast-1.compute.internal    <none>           <none>
+web-58f7958897-v7467   1/1     Running   0          10s   10.42.1.6     ip-10-42-1-104.ap-southeast-1.compute.internal   <none>           <none>
+web-58f7958897-wsh7b   1/1     Running   0          10s   10.42.2.33    ip-10-42-2-26.ap-southeast-1.compute.internal    <none>           <none>
+namespace/zero-downtime unchanged
+service/web unchanged
+deployment.apps/loadgen created
+deployment.apps/web unchanged
+poddisruptionbudget.policy/web configured
+deployment "web" successfully rolled out
+NAME                       READY   STATUS              RESTARTS   AGE     IP            NODE                                             NOMINATED NODE   READINESS GATES
+loadgen-7d795f47b5-7ghdx   0/1     ContainerCreating   0          1s      <none>        ip-10-42-1-121.ap-southeast-1.compute.internal   <none>           <none>
+web-58f7958897-95qmq       1/1     Running             0          4m55s   10.42.2.221   ip-10-42-2-26.ap-southeast-1.compute.internal    <none>           <none>
+web-58f7958897-n5nmq       1/1     Running             0          4m55s   10.42.1.31    ip-10-42-1-104.ap-southeast-1.compute.internal   <none>           <none>
+web-58f7958897-sl28v       1/1     Running             0          4m55s   10.42.1.230   ip-10-42-1-104.ap-southeast-1.compute.internal   <none>           <none>
+web-58f7958897-sv54v       1/1     Running             0          4m55s   10.42.2.36    ip-10-42-2-26.ap-southeast-1.compute.internal    <none>           <none>
+web-58f7958897-v7467       1/1     Running             0          4m55s   10.42.1.6     ip-10-42-1-104.ap-southeast-1.compute.internal   <none>           <none>
+web-58f7958897-wsh7b       1/1     Running             0          4m55s   10.42.2.33    ip-10-42-2-26.ap-southeast-1.compute.internal    <none>           <none>

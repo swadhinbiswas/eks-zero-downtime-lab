@@ -1,0 +1,8 @@
+region                   = "ap-southeast-1"
+cluster_name             = "nifty-eks-lab"
+kubernetes_version       = "1.35" # set to 1.36 after the control plane upgrade
+blue_kubernetes_version  = "1.35"
+tools_kubernetes_version = "1.35"
+green_kubernetes_version = "1.35" # set to 1.36 after the control plane upgrade
+green_desired_size       = 0      # the EKS module ignores changes; scale with the EKS API
+upgrade_version          = "1.36"

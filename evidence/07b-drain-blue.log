@@ -1,0 +1,24 @@
+draining ip-10-42-1-104.ap-southeast-1.compute.internal
+node/ip-10-42-1-104.ap-southeast-1.compute.internal cordoned
+Warning: ignoring DaemonSet-managed Pods: kube-system/aws-node-xfz5f, kube-system/kube-proxy-pzx2j
+evicting pod zero-downtime/web-bff79ff7d-dm8k5
+evicting pod zero-downtime/web-bff79ff7d-bxfxr
+evicting pod zero-downtime/web-bff79ff7d-d5f44
+error when evicting pods/"web-bff79ff7d-bxfxr" -n "zero-downtime" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod zero-downtime/web-bff79ff7d-bxfxr
+pod/web-bff79ff7d-d5f44 evicted
+pod/web-bff79ff7d-dm8k5 evicted
+pod/web-bff79ff7d-bxfxr evicted
+node/ip-10-42-1-104.ap-southeast-1.compute.internal drained
+draining ip-10-42-2-26.ap-southeast-1.compute.internal
+node/ip-10-42-2-26.ap-southeast-1.compute.internal cordoned
+Warning: ignoring DaemonSet-managed Pods: kube-system/aws-node-f6lfd, kube-system/kube-proxy-9h56p
+evicting pod zero-downtime/web-bff79ff7d-hhx8h
+evicting pod zero-downtime/web-bff79ff7d-g5x87
+evicting pod zero-downtime/web-bff79ff7d-h496v
+error when evicting pods/"web-bff79ff7d-hhx8h" -n "zero-downtime" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod zero-downtime/web-bff79ff7d-hhx8h
+pod/web-bff79ff7d-g5x87 evicted
+pod/web-bff79ff7d-h496v evicted
+pod/web-bff79ff7d-hhx8h evicted
+node/ip-10-42-2-26.ap-southeast-1.compute.internal drained

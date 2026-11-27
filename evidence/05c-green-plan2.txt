@@ -1,0 +1,128 @@
+[0m[1mmodule.eks.data.aws_caller_identity.current[0]: Reading...[0m[0m
+[0m[1mmodule.eks.data.aws_iam_policy_document.assume_role_policy[0]: Reading...[0m[0m
+[0m[1mmodule.eks.data.aws_partition.current[0]: Reading...[0m[0m
+[0m[1mdata.aws_availability_zones.available: Reading...[0m[0m
+[0m[1mmodule.eks.module.kms.data.aws_caller_identity.current[0]: Reading...[0m[0m
+[0m[1mmodule.eks.module.kms.data.aws_partition.current[0]: Reading...[0m[0m
+[0m[1mmodule.eks.aws_cloudwatch_log_group.this[0]: Refreshing state... [id=/aws/eks/nifty-eks-lab/cluster][0m
+[0m[1mmodule.vpc.aws_vpc.this[0]: Refreshing state... [id=vpc-084443a819ade6d00][0m
+[0m[1mmodule.eks.module.kms.data.aws_partition.current[0]: Read complete after 0s [id=aws][0m
+[0m[1mmodule.eks.data.aws_partition.current[0]: Read complete after 0s [id=aws][0m
+[0m[1mmodule.eks.data.aws_iam_policy_document.assume_role_policy[0]: Read complete after 0s [id=2830595799][0m
+[0m[1mmodule.eks.aws_iam_role.this[0]: Refreshing state... [id=nifty-eks-lab-cluster-20261127102712677800000001][0m
+[0m[1mmodule.eks.data.aws_iam_policy_document.custom[0]: Reading...[0m[0m
+[0m[1mmodule.eks.data.aws_iam_policy_document.custom[0]: Read complete after 0s [id=513122117][0m
+[0m[1mmodule.eks.aws_iam_policy.custom[0]: Refreshing state... [id=arn:aws:iam::<account-id>:policy/nifty-eks-lab-cluster-20261127102712678500000002][0m
+[0m[1mmodule.eks.data.aws_caller_identity.current[0]: Read complete after 0s [id=<account-id>][0m
+[0m[1mmodule.eks.data.aws_iam_session_context.current[0]: Reading...[0m[0m
+[0m[1mmodule.eks.data.aws_iam_session_context.current[0]: Read complete after 0s [id=arn:aws:iam::<account-id>:root][0m
+[0m[1mmodule.eks.module.kms.data.aws_caller_identity.current[0]: Read complete after 0s [id=<account-id>][0m
+[0m[1mdata.aws_availability_zones.available: Read complete after 0s [id=ap-southeast-1][0m
+[0m[1mmodule.vpc.aws_default_route_table.default[0]: Refreshing state... [id=rtb-0149c8d0ae583ffc2][0m
+[0m[1mmodule.vpc.aws_default_security_group.this[0]: Refreshing state... [id=sg-0a53d13e7edee5514][0m
+[0m[1mmodule.eks.aws_security_group.cluster[0]: Refreshing state... [id=sg-0bef1242044dc56e8][0m
+[0m[1mmodule.vpc.aws_default_network_acl.this[0]: Refreshing state... [id=acl-0404b5741e7dd5910][0m
+[0m[1mmodule.vpc.aws_route_table.public[0]: Refreshing state... [id=rtb-0cbe820d9527e9fd0][0m
+[0m[1mmodule.vpc.aws_internet_gateway.this[0]: Refreshing state... [id=igw-0f1b37738176b8a3c][0m
+[0m[1mmodule.vpc.aws_subnet.public[0]: Refreshing state... [id=subnet-0ab9b5b36905774d0][0m
+[0m[1mmodule.vpc.aws_subnet.public[1]: Refreshing state... [id=subnet-0250b9e02835c2a02][0m
+[0m[1mmodule.eks.aws_security_group.node[0]: Refreshing state... [id=sg-05aeda7a60a800f90][0m
+[0m[1mmodule.vpc.aws_route.public_internet_gateway[0]: Refreshing state... [id=r-rtb-0cbe820d9527e9fd01080289494][0m
+[0m[1mmodule.vpc.aws_route_table_association.public[0]: Refreshing state... [id=rtbassoc-0410364f106141e32][0m
+[0m[1mmodule.vpc.aws_route_table_association.public[1]: Refreshing state... [id=rtbassoc-0dbbf3d10901cea97][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["green"].data.aws_partition.current: Reading...[0m[0m
+[0m[1mmodule.eks.module.eks_managed_node_group["tools"].data.aws_caller_identity.current: Reading...[0m[0m
+[0m[1mmodule.eks.module.eks_managed_node_group["blue"].data.aws_caller_identity.current: Reading...[0m[0m
+[0m[1mmodule.eks.module.eks_managed_node_group["tools"].data.aws_partition.current: Reading...[0m[0m
+[0m[1mmodule.eks.module.eks_managed_node_group["green"].data.aws_caller_identity.current: Reading...[0m[0m
+[0m[1mmodule.eks.module.eks_managed_node_group["tools"].data.aws_partition.current: Read complete after 0s [id=aws][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["green"].data.aws_partition.current: Read complete after 0s [id=aws][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["blue"].data.aws_partition.current: Reading...[0m[0m
+[0m[1mmodule.eks.module.eks_managed_node_group["blue"].data.aws_partition.current: Read complete after 0s [id=aws][0m
+[0m[1mmodule.eks.aws_security_group_rule.node["ingress_self_coredns_udp"]: Refreshing state... [id=sgrule-506233471][0m
+[0m[1mmodule.eks.aws_security_group_rule.node["ingress_cluster_9443_webhook"]: Refreshing state... [id=sgrule-3418473299][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["tools"].data.aws_caller_identity.current: Read complete after 0s [id=<account-id>][0m
+[0m[1mmodule.eks.aws_security_group_rule.node["egress_all"]: Refreshing state... [id=sgrule-792042918][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["green"].data.aws_caller_identity.current: Read complete after 0s [id=<account-id>][0m
+[0m[1mmodule.eks.aws_security_group_rule.node["ingress_cluster_4443_webhook"]: Refreshing state... [id=sgrule-1971235631][0m
+[0m[1mmodule.eks.aws_security_group_rule.node["ingress_cluster_kubelet"]: Refreshing state... [id=sgrule-1723209388][0m
+[0m[1mmodule.eks.aws_security_group_rule.node["ingress_cluster_8443_webhook"]: Refreshing state... [id=sgrule-2942365848][0m
+[0m[1mmodule.eks.aws_security_group_rule.node["ingress_self_coredns_tcp"]: Refreshing state... [id=sgrule-3128107408][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["blue"].data.aws_caller_identity.current: Read complete after 0s [id=<account-id>][0m
+[0m[1mmodule.eks.aws_security_group_rule.node["ingress_self_all"]: Refreshing state... [id=sgrule-1080913222][0m
+[0m[1mmodule.eks.aws_security_group_rule.node["ingress_nodes_ephemeral"]: Refreshing state... [id=sgrule-2167224935][0m
+[0m[1mmodule.eks.aws_security_group_rule.node["ingress_cluster_6443_webhook"]: Refreshing state... [id=sgrule-3158101177][0m
+[0m[1mmodule.eks.aws_security_group_rule.node["ingress_cluster_443"]: Refreshing state... [id=sgrule-3422978140][0m
+[0m[1mmodule.eks.aws_security_group_rule.cluster["ingress_nodes_443"]: Refreshing state... [id=sgrule-3667797903][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["tools"].data.aws_iam_policy_document.assume_role_policy[0]: Reading...[0m[0m
+[0m[1mmodule.eks.module.eks_managed_node_group["tools"].data.aws_iam_policy_document.assume_role_policy[0]: Read complete after 0s [id=2560088296][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["blue"].data.aws_iam_policy_document.assume_role_policy[0]: Reading...[0m[0m
+[0m[1mmodule.eks.module.eks_managed_node_group["blue"].data.aws_iam_policy_document.assume_role_policy[0]: Read complete after 0s [id=2560088296][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["green"].data.aws_iam_policy_document.assume_role_policy[0]: Reading...[0m[0m
+[0m[1mmodule.eks.module.eks_managed_node_group["green"].data.aws_iam_policy_document.assume_role_policy[0]: Read complete after 0s [id=2560088296][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["blue"].aws_iam_role.this[0]: Refreshing state... [id=blue-eks-node-group-2026112710273615890000000a][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["tools"].aws_iam_role.this[0]: Refreshing state... [id=tools-eks-node-group-20261127104227282700000001][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["green"].aws_iam_role.this[0]: Refreshing state... [id=green-eks-node-group-2026112710273615940000000b][0m
+[0m[1mmodule.eks.aws_iam_role_policy_attachment.this["AmazonEKSVPCResourceController"]: Refreshing state... [id=nifty-eks-lab-cluster-20261127102712677800000001-20261127102714997200000003][0m
+[0m[1mmodule.eks.aws_iam_role_policy_attachment.custom[0]: Refreshing state... [id=nifty-eks-lab-cluster-20261127102712677800000001-20261127102714999200000004][0m
+[0m[1mmodule.eks.aws_iam_role_policy_attachment.this["AmazonEKSClusterPolicy"]: Refreshing state... [id=nifty-eks-lab-cluster-20261127102712677800000001-20261127102715320400000005][0m
+[0m[1mmodule.eks.module.kms.data.aws_iam_policy_document.this[0]: Reading...[0m[0m
+[0m[1mmodule.eks.module.kms.data.aws_iam_policy_document.this[0]: Read complete after 0s [id=2499896520][0m
+[0m[1mmodule.eks.module.kms.aws_kms_key.this[0]: Refreshing state... [id=1a072ce2-eabe-4115-b202-1a4c9673ed8a][0m
+[0m[1mmodule.eks.module.kms.aws_kms_alias.this["cluster"]: Refreshing state... [id=alias/eks/nifty-eks-lab][0m
+[0m[1mmodule.eks.aws_iam_policy.cluster_encryption[0]: Refreshing state... [id=arn:aws:iam::<account-id>:policy/nifty-eks-lab-cluster-ClusterEncryption20261127102735868400000009][0m
+[0m[1mmodule.eks.aws_eks_cluster.this[0]: Refreshing state... [id=nifty-eks-lab][0m
+[0m[1mmodule.eks.aws_ec2_tag.cluster_primary_security_group["Project"]: Refreshing state... [id=sg-0d34136a94e0f6df6,Project][0m
+[0m[1mmodule.eks.aws_eks_access_entry.this["cluster_creator"]: Refreshing state... [id=nifty-eks-lab:arn:aws:iam::<account-id>:root][0m
+[0m[1mmodule.eks.data.tls_certificate.this[0]: Reading...[0m[0m
+[0m[1mmodule.eks.time_sleep.this[0]: Refreshing state... [id=2026-11-27T10:37:13Z][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["tools"].module.user_data.null_resource.validate_cluster_service_cidr: Refreshing state... [id=5031445776321786296][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["green"].module.user_data.null_resource.validate_cluster_service_cidr: Refreshing state... [id=2534031567529309910][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["blue"].module.user_data.null_resource.validate_cluster_service_cidr: Refreshing state... [id=7151436769366671924][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["blue"].aws_iam_role_policy_attachment.this["AmazonEKS_CNI_Policy"]: Refreshing state... [id=blue-eks-node-group-2026112710273615890000000a-2026112710273762690000000d][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["green"].aws_iam_role_policy_attachment.this["AmazonEC2ContainerRegistryReadOnly"]: Refreshing state... [id=green-eks-node-group-2026112710273615940000000b-20261127102737662900000010][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["blue"].aws_iam_role_policy_attachment.this["AmazonEKSWorkerNodePolicy"]: Refreshing state... [id=blue-eks-node-group-2026112710273615890000000a-20261127102737922900000012][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["tools"].aws_iam_role_policy_attachment.this["AmazonEKSWorkerNodePolicy"]: Refreshing state... [id=tools-eks-node-group-20261127104227282700000001-20261127104229379000000002][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["green"].aws_iam_role_policy_attachment.this["AmazonEKS_CNI_Policy"]: Refreshing state... [id=green-eks-node-group-2026112710273615940000000b-20261127102737834800000011][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["green"].aws_iam_role_policy_attachment.this["AmazonEKSWorkerNodePolicy"]: Refreshing state... [id=green-eks-node-group-2026112710273615940000000b-2026112710273765850000000f][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["blue"].aws_iam_role_policy_attachment.this["AmazonEC2ContainerRegistryReadOnly"]: Refreshing state... [id=blue-eks-node-group-2026112710273615890000000a-2026112710273763060000000e][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["tools"].aws_iam_role_policy_attachment.this["AmazonEKS_CNI_Policy"]: Refreshing state... [id=tools-eks-node-group-20261127104227282700000001-20261127104229934800000004][0m
+[0m[1mmodule.eks.data.tls_certificate.this[0]: Read complete after 0s [id=e612b2443a55ee2c98467bff460cf41a1094cd46][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["tools"].aws_iam_role_policy_attachment.this["AmazonEC2ContainerRegistryReadOnly"]: Refreshing state... [id=tools-eks-node-group-20261127104227282700000001-20261127104229659700000003][0m
+[0m[1mmodule.eks.aws_iam_role_policy_attachment.cluster_encryption[0]: Refreshing state... [id=nifty-eks-lab-cluster-20261127102712677800000001-2026112710273720730000000c][0m
+[0m[1mmodule.eks.aws_eks_access_policy_association.this["cluster_creator_admin"]: Refreshing state... [id=nifty-eks-lab#arn:aws:iam::<account-id>:root#arn:aws:eks::aws:cluster-access-policy/AmazonEKSClusterAdminPolicy][0m
+[0m[1mmodule.eks.aws_iam_openid_connect_provider.oidc_provider[0]: Refreshing state... [id=arn:aws:iam::<account-id>:oidc-provider/oidc.eks.ap-southeast-1.amazonaws.com/id/2EBAE628B075AF190E42356CE61C2F38][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["blue"].aws_launch_template.this[0]: Refreshing state... [id=lt-030f398d000887531][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["tools"].aws_launch_template.this[0]: Refreshing state... [id=lt-0bdb9641b3f8ddaf7][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["green"].aws_launch_template.this[0]: Refreshing state... [id=lt-07104db9141176ddf][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["green"].aws_eks_node_group.this[0]: Refreshing state... [id=nifty-eks-lab:green-20261127103719715700000017][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["blue"].aws_eks_node_group.this[0]: Refreshing state... [id=nifty-eks-lab:blue-20261127103719716200000019][0m
+[0m[1mmodule.eks.module.eks_managed_node_group["tools"].aws_eks_node_group.this[0]: Refreshing state... [id=nifty-eks-lab:tools-20261127104236348100000007][0m
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  [33m~[0m update in-place[0m
+
+Terraform will perform the following actions:
+
+[1m  # module.eks.module.eks_managed_node_group["green"].aws_eks_node_group.this[0][0m will be updated in-place
+[0m  [33m~[0m[0m resource "aws_eks_node_group" "this" {
+        id                     = "nifty-eks-lab:green-20261127103719715700000017"
+        tags                   = {
+            "Name"    = "green"
+            "Project" = "eks-zero-downtime-lab"
+        }
+      [33m~[0m[0m version                = "1.35" [33m->[0m[0m "1.36"
+        [90m# (15 unchanged attributes hidden)[0m[0m
+
+        [90m# (4 unchanged blocks hidden)[0m[0m
+    }
+
+[1mPlan:[0m [0m0 to add, 1 to change, 0 to destroy.
+[90m
+─────────────────────────────────────────────────────────────────────────────[0m
+
+Saved the plan to: tfplan-green2
+
+To perform exactly these actions, run the following command to apply:
+    terraform apply "tfplan-green2"

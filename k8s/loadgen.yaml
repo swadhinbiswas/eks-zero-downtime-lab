@@ -1,0 +1,41 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: loadgen
+  namespace: zero-downtime
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: loadgen
+  template:
+    metadata:
+      labels:
+        app: loadgen
+    spec:
+      nodeSelector:
+        role: tools
+      tolerations:
+        - key: "role"
+          operator: "Equal"
+          value: "tools"
+          effect: "NoSchedule"
+      containers:
+        - name: loadgen
+          image: curlimages/curl:8.10.1
+          command:
+            - /bin/sh
+            - -c
+            - |
+              while true; do
+                code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 2 http://web.zero-downtime.svc.cluster.local/ || true)
+                echo "$(date -u +%FT%TZ) ${code:-000}"
+                sleep 1
+              done
+          resources:
+            requests:
+              cpu: 20m
+              memory: 16Mi
+            limits:
+              cpu: 100m
+              memory: 32Mi
