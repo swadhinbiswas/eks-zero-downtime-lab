@@ -55,6 +55,7 @@ The second drain passed **79/79**. The first failure is documented in [`evidence
 - AWS CLI v2 with a valid session.
 - Terraform 1.6 or later.
 - `kubectl`.
+- `timeout` from GNU coreutils, or `gtimeout` on macOS, for the load-test collector.
 - Permission to create VPC, EKS, IAM, EC2 and EBS resources.
 - A dedicated lab account or profile. Do not run this in a shared production account.
 
@@ -210,7 +211,7 @@ kubectl kustomize k8s/ >/dev/null
 bash -n scripts/*.sh
 ```
 
-These pass on the committed tree. The repository does not include a GitHub Actions workflow yet. Add one for `terraform fmt`, `terraform validate` and `kubectl kustomize` when the account's Actions billing is active.
+These pass on the committed tree. The repository does not include a GitHub Actions workflow yet. Add one for `terraform fmt`, `terraform validate` and `kubectl kustomize` if you want CI.
 
 ## Repository layout
 
