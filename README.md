@@ -198,6 +198,20 @@ These are the things that cost time in the actual run.
 3. **Update `kubernetes_version` before the next apply after a manual control-plane upgrade.** If Terraform still has 1.35 while EKS is on 1.36, the next apply can try to revert the cluster. This happened during the run and is why the final flow updates `terraform.tfvars` first.
 4. **Public subnets keep the lab cheap, not production-safe.** There is no NAT gateway and no load balancer. The EKS endpoint is public. Destroy the lab after the test.
 
+## Validation
+
+Run these checks before committing:
+
+```bash
+terraform fmt -check -recursive
+terraform init -backend=false
+terraform validate
+kubectl kustomize k8s/ >/dev/null
+bash -n scripts/*.sh
+```
+
+These pass on the committed tree. The repository does not include a GitHub Actions workflow yet. Add one for `terraform fmt`, `terraform validate` and `kubectl kustomize` when the account's Actions billing is active.
+
 ## Repository layout
 
 ```text
